@@ -1,6 +1,6 @@
-# Spaced Repetition System for Enhanced Learning
+# 🧠 Spaced Repetition System for Enhanced Learning
 
-## Overview
+## 📘 Overview
 
 The **Spaced Repetition System for Enhanced Learning** is an intelligent learning platform that combines **Natural Language Processing (NLP)** and the **SM-2 Spaced Repetition Algorithm** to improve long-term knowledge retention.
 
@@ -64,6 +64,12 @@ The system automatically extracts content from uploaded PDF study materials, gen
 ### PDF Processing
 - pdfplumber 0.10.2
 
+### Development Tools
+- npm 9.6.7
+- pip 23.3.1
+- PM2 5.3.0
+- Git
+- VS Code 1.89.0
 
 ### Algorithms
 - SM-2 Spaced Repetition Algorithm
@@ -96,79 +102,138 @@ The system automatically extracts content from uploaded PDF study materials, gen
 - Provide personalized learning experiences.
 - Enable continuous progress tracking and performance analysis.
 
+
 ---
 
-📸 Screenshots
-1. Login Page
+## 📸 Screenshots
 
+### 1. Login Page
 The login page allows users to securely access the system using their credentials. New users can register as Student or Admin.
 
-<p align="center"> <img src="fig/fig01.png" width="900"> </p>
-2. Dashboard
+<p align="center">
+  <img src="./screenshots/fig01.png" width="900">
+</p>
 
+---
+
+### 2. Dashboard
 The dashboard provides an overview of user activity, study progress, and quick access to features.
 
-<p align="center"> <img src="fig/fig02.png" width="900"> </p>
-3. Study Sets Management
+<p align="center">
+  <img src="./screenshots/fig02.png" width="900">
+</p>
 
+---
+
+### 3. Study Sets Management
 Users can view, organize, and manage all their study sets in a structured format.
 
-<p align="center"> <img src="fig/fig03.png" width="900"> </p>
-4. Upload Study Set
+<p align="center">
+  <img src="./screenshots/fig03.png" width="900">
+</p>
 
+---
+
+### 4. Upload Study Set
 Users can upload new study materials which are processed by the NLP engine.
 
-<p align="center"> <img src="fig/fig04.png" width="900"> </p>
-5. Study Set Hierarchy
+<p align="center">
+  <img src="./screenshots/fig04.png" width="900">
+</p>
 
+---
+
+### 5. Study Set Hierarchy
 Displays subjects and topics in an expandable structured format.
 
-<p align="center"> <img src="fig/fig05.png" width="900"> </p>
-6. Review Session - Topic View
+<p align="center">
+  <img src="./screenshots/fig05.png" width="900">
+</p>
 
+---
+
+### 6. Review Session - Topic View
 Shows available questions for a selected topic in spaced repetition mode.
 
-<p align="center"> <img src="fig/fig06.png" width="900"> </p>
-7. Review Session - Question View
+<p align="center">
+  <img src="./screenshots/fig06.png" width="900">
+</p>
 
+---
+
+### 7. Review Session - Question View
 Users attempt to answer questions before revealing the solution.
 
-<p align="center"> <img src="fig/fig07.png" width="900"> </p>
-8. Review Session - Answer Evaluation
+<p align="center">
+  <img src="./screenshots/fig07.png" width="900">
+</p>
 
+---
+
+### 8. Review Session - Answer Evaluation
 Users view answers and provide feedback (Forgot, Incorrect, Good, Perfect).
 
-<p align="center"> <img src="fig/fig08.png" width="900"> </p>
-9. AI Explanation View
+<p align="center">
+  <img src="./screenshots/fig08.png" width="900">
+</p>
 
+---
+
+### 9. AI Explanation View
 AI provides detailed explanations for better conceptual understanding.
 
-<p align="center"> <img src="fig/fig09.png" width="900"> </p>
-10. Improper Question Dialog
+<p align="center">
+  <img src="./screenshots/fig09.png" width="900">
+</p>
 
+---
+
+### 10. Improper Question Dialog
 System confirmation before removing a question from future reviews.
 
-<p align="center"> <img src="fig/fig10.png" width="900"> </p>
-11. Learning Statistics
+<p align="center">
+  <img src="./screenshots/fig10.png" width="900">
+</p>
 
+---
+
+### 11. Learning Statistics
 Shows subject-wise performance and review quality distribution.
 
-<p align="center"> <img src="fig/fig11.png" width="900"> </p>
-12. Performance Analysis
+<p align="center">
+  <img src="./screenshots/fig11.png" width="900">
+</p>
 
+---
+
+### 12. Performance Analysis
 Detailed breakdown of strong and weak subjects.
 
-<p align="center"> <img src="fig/fig12.png" width="900"> </p>
-13. Strong vs Weak Subjects
+<p align="center">
+  <img src="./screenshots/fig12.png" width="900">
+</p>
 
+---
+
+### 13. Strong vs Weak Subjects
 Highlights areas that need improvement.
 
-<p align="center"> <img src="fig/fig13.png" width="900"> </p>
-14. Admin - Subject Difficulty
+<p align="center">
+  <img src="./screenshots/fig13.png" width="900">
+</p>
 
+---
+
+### 14. Admin - Subject Difficulty
 Shows subject difficulty based on student performance.
 
-<p align="center"> <img src="fig/fig15.png" width="900"> </p>
+<p align="center">
+  <img src="./screenshots/fig15.png" width="900">
+</p>
+
+---
 
 
+## License
 
+This project is developed for academic and educational purposes.
