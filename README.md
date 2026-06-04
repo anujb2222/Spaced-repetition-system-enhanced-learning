@@ -234,6 +234,3 @@ Shows subject difficulty based on student performance.
 ---
 
 
-## License
-
-This project is developed for academic and educational purposes.
